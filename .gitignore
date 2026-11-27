@@ -2,3 +2,7 @@ index.backup-v1.html
 __pycache__/
 *.pyc
 .DS_Store
+
+# Local agent notes (private)
+.hermes/
+.hermes.md
